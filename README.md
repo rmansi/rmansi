@@ -8,7 +8,7 @@ I build ML systems and test them the way they'll be used: time-based splits, lea
 
 | Project | Highlights | Stack |
 |---|---|---|
-| [Hybrid Recommender System](https://github.com/rmansi/hybrid-recsys) | ALS, BPR and two-tower models; ALS +65% Recall@10 over popularity | PyTorch, Python |
+| [Hybrid Recommender System](https://github.com/rmansi/hybrid-recsys) | 2.75M Amazon interactions; ALS 2x popularity on Recall@10; two-tower recommends never-seen products (cold Recall@10 0.018); error analysis | PyTorch, ALS, Sentence Transformers, Streamlit |
 | [Fraud Detection MLOps](https://github.com/rmansi/ieee-fraud-detection-mlops) | XGBoost AUC-PR 0.578 vs. 0.177; FastAPI service with MLflow, Grafana and CI; latency cut ~85% | XGBoost, FastAPI, Docker, MLflow |
 | [UM-Dearborn RAG Chatbot](https://github.com/rmansi/umdearborn-rag-chatbot) | Team project; I built the scraper that grew the KB from 16 to 3,557 pages; 100% context recall | Selenium, ChromaDB, Llama 3, FastAPI |
 | [NBA MVP Prediction](https://github.com/rmansi/NBA-MVP-prediction) | 30-season backtest; RF picks the real MVP 16/30; found and fixed a leakage bug | scikit-learn, Selenium |
