@@ -4,6 +4,8 @@ ML Engineer / Data Scientist · MS Data Science, University of Michigan-Dearborn
 
 I build ML and LLM systems and test them the way they'll be used: time-based splits, leakage checks and metrics that fit the problem.
 
+**Open to full-time ML Engineer, AI Engineer and Data Scientist roles in the US, starting January 2027.**
+
 ## Featured projects
 
 | Project | Highlights | Stack |
